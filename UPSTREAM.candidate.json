@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "activation": "requires-contracts-and-review",
+  "candidates": [
+    {
+      "id": "dsh",
+      "current": "0.2.1-rc.3",
+      "available": "0.3.0-rc.1",
+      "revision": "sha512-phmaf91dmom0fQ7aHhLz37fV8jl6NAbpZYCUd3/g8AJ6ifwRvly5bWRr9nzgoAFPJ/n0SGiGgJG9ksaSLmWPKA==",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/tags"
+    },
+    {
+      "id": "gateway",
+      "current": "06059b00cf1c501bc2bb7e5c5948a0b87c79ecd3a29bc10a5ac65028d0ad0d5b",
+      "available": "7342dd557fe46504db5707d36044b8df3afbfe98db350aa50a4b8bf820a67105",
+      "revision": "7342dd557fe46504db5707d36044b8df3afbfe98db350aa50a4b8bf820a67105",
+      "url": "https://api.seedance.nz/docs/llms.txt"
+    }
+  ]
+}
