@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "activation": "requires-contracts-and-review",
+  "candidates": [
+    {
+      "id": "canvas",
+      "current": "3.3.7",
+      "available": "3.6.8",
+      "revision": "d88046910b6f3f8fd2eb581810b26addce4cf320",
+      "url": "https://github.com/T8mars/T8-penguin-canvas/commits/main"
+    },
+    {
+      "id": "dsh",
+      "current": "0.2.1-rc.3",
+      "available": "0.3.0-rc.2",
+      "revision": "sha512-BJ0uIr5IzKTt3ngON6wwzl1SNTTmU4PMFmPO3lpaxOGgfk7Mrk765Xie+Wptmm7lK9wWVs004+iVaTmuPkAM/A==",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/tags"
+    },
+    {
+      "id": "gateway",
+      "current": "06059b00cf1c501bc2bb7e5c5948a0b87c79ecd3a29bc10a5ac65028d0ad0d5b",
+      "available": "7f0483a6bb1f0c307b338fd15c142fcb097ef9df6f16665cd9154c6d98842a0f",
+      "revision": "7f0483a6bb1f0c307b338fd15c142fcb097ef9df6f16665cd9154c6d98842a0f",
+      "url": "https://api.seedance.nz/docs/llms.txt"
+    }
+  ]
+}
